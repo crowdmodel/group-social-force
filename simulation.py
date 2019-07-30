@@ -466,6 +466,7 @@ def simulation(CSVFile):
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
+                pygame.display.quit()
             elif event.type == pygame.MOUSEBUTTONDOWN:
                 (mouseX, mouseY) = pygame.mouse.get_pos()
             # elif event.type == pygame.MOUSEBUTTONUP:
